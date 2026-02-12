@@ -1,0 +1,47 @@
+<%- include("includes/header.ejs") %>
+    <div class="div_url">
+        <div class="contact t-3">
+            <div class="col-8 offset-2">
+                <form novalidate class="needs-validation">
+                    <div class="mb-3 col-md-8">
+                        <lable for="name" class="form-label">Name</lable>
+                        <input placeholder="Enter Your Name" type="text" class="form-control" required>
+                        <div class="valid-feedback">Title looks good!</div>
+                    </div>
+
+                    <div class="mb-3 col-md-8">
+                        <lable for="description" class="form-label">Feedback</lable>
+                        <textarea placeholder="enter description" class="form-control" required></textarea>
+                        <div class="invalid-feedback">Enter your feedback
+                        </div>
+                    </div>
+
+                    <div class="row1">
+                        <div class="mb-3 col-md-8">
+                            <lable for="price" class="form-label">Photography Type</lable>
+                            <input name="listing[price]" placeholder="You Like" class="form-control" required>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <div class="mb-3 col-md-8">
+                            <lable for="country" class="form-label">Country</lable>
+                            <input name="listing[country]" placeholder="India" type="text" class="form-control"
+                                required>
+                            <div class="invalid-feedback">Price should be valid</div>
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3 col-md-8">
+                        <lable for="location" class="form-label">Photography Type</lable>
+                        <input name="listing[location]" placeholder="Enter your favorite Photography" type="text"
+                            class="form-control" required>
+                        <div class="invalid-feedback">Location should be valid</div>
+                    </div>
+
+                    <button class="btn btn-dark add-btn mt-3">Add</button>
+                </form>
+            </div>
+        </div>
+        <%- include("includes/footer.ejs") %>
+    </div>

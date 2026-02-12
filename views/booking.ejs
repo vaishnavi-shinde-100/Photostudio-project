@@ -1,0 +1,30 @@
+<%- include("includes/header.ejs") %>
+    <div class="booking">
+        <div class="booking-img"></div>
+        <form action="/submit-booking" method="POST" class="booking_form">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="date">Preferred Date:</label>
+            <input type="date" id="date" name="date" required />
+
+            <label for="type">Type of Photography:</label>
+            <select id="type" name="type">
+                <option value="portrait">Portrait Photography</option>
+                <option value="documentary">Documentary Style</option>
+                <option value="conceptual">Conceptual Art</option>
+                <option value="event">Event Coverage</option>
+            </select>
+
+            <label for="notes">Additional Notes / Concept Ideas:</label>
+            <textarea id="notes" name="notes" rows="4"></textarea>
+            <br>
+            <button type="button" class="btn btn-outline-warning" style="font-size: 1rem; font-weight: 600;">Submit
+                Booking</button>
+        </form>
+        <%- include("includes/footer.ejs") %>
+    </div>
+    </body>
